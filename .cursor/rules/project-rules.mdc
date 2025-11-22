@@ -1,0 +1,9 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+
+# project rules
+
+- we are using payloadcms (v3), nextjs app  router, shadcn/ui, react 19, and pnpm. so make sure to keep that in mind.

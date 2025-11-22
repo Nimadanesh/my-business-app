@@ -1,0 +1,19 @@
+import React from "react";
+import { IconProps } from "./IconsType";
+
+export default function Minus({ width = 16, height = 2, fill = "#B1B5C3" }: IconProps) {
+  return (
+    <svg
+      width={width}
+      height={height}
+      viewBox="0 0 16 2"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M15 1.75H1C0.586 1.75 0.25 1.414 0.25 1C0.25 0.586 0.586 0.25 1 0.25H15C15.414 0.25 15.75 0.586 15.75 1C15.75 1.414 15.414 1.75 15 1.75Z"
+        fill={fill}
+      />
+    </svg>
+  );
+}

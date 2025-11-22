@@ -1,0 +1,12 @@
+/.husky
+/.next
+/build
+/media
+/node_modules
+
+.env
+
+tsconfig.tsbuildinfo
+colors.ts
+
+.DS_Store

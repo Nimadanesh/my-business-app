@@ -1,0 +1,17 @@
+/.husky
+/.next
+/build
+/media
+/node_modules
+/public
+
+.env
+
+.gitignore
+.npmrc
+
+
+
+pnpm-lock.yaml
+payload-types.ts
+importMap.js

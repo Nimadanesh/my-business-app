@@ -1,0 +1,21 @@
+# install REST Client vscode extension
+
+POST http://localhost:3000/api/auth/otp/authenticate HTTP/1.1
+content-type: application/json
+
+{
+    "phoneNumber": "09123456789",
+    "name": "سیروس",
+    "lastName": "قایقران",
+    "state": "گیلان",
+}
+
+###
+
+POST http://localhost:3000/api/auth/otp/verify HTTP/1.1
+content-type: application/json
+
+{
+    "phoneNumber": "09123456789",
+    "code": "4747"
+}
